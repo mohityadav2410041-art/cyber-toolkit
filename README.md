@@ -62,8 +62,8 @@ cybertoolkit/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/cybertoolkit.git
-cd cybertoolkit
+git clone https://github.com/mohityadav2410041-art/cyber-toolkit.git
+cd cyber toolkit
 ```
 
 Install dependencies:
